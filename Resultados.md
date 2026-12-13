@@ -1,12 +1,33 @@
-## Resultados de pruebas — Problema 3
+# Resultados de pruebas — Problema 3
 
-Se han implementado las pruebas JUnit del recomendador de riego a partir de los casos diseñados en el ejercicio teórico.
+Unidad probada: `Problema3.recomendarRiego`. La implementación de pruebas corresponde a Adrián y Aitana.
 
-Se han ejecutado **289 pruebas**, todas superadas, sin fallos ni errores.
+| Fecha | Commit | Tests | Fallos | Errores | Cobertura de líneas | Cobertura de ramas |
+|---|---|---|---|---|---|---|
+| 2026-12-13 | a964e32 | 289 | 0 | 0 | 100 % (15/15) | 100 % (28/28) |
 
-El informe JaCoCo muestra un **100 % de cobertura de instrucciones, ramas y líneas**, superando el mínimo del 80 % requerido.
+## Casos ejecutados
 
-Los informes de pruebas se han generado mediante Maven Surefire y JaCoCo.
+| Conjunto | Casos |
+|---|---|
+| Each use | 19 |
+| Pairwise | 247 |
+| Decisiones, MC/DC y valores límite | 22 |
+| Salida por defecto | 1 |
 
-La implementación de pruebas corresponde a Adrián y Aitana.
-<img width="1917" height="247" alt="image" src="https://github.com/user-attachments/assets/390ea02a-ad48-41df-90e8-8d76f6ef5bc0" />
+## Observaciones
+
+- MC/DC: la condición `humedad >= 20` de Riego Ligero no se puede aislar por completo por el `if` anterior de Riego Intenso.
+- Ningún test ha fallado.
+
+## Cómo reproducirlo
+
+`mvn clean verify site`
+
+## Surefire
+
+![Informe de Surefire](surefire.png)
+
+## JaCoCo
+
+![Informe de JaCoCo](jacoco.png)
