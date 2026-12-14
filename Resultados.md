@@ -4,7 +4,7 @@ Unidad probada: `Problema3.recomendarRiego`. La implementación de pruebas corre
 
 | Fecha | Commit | Tests | Fallos | Errores | Cobertura de líneas | Cobertura de ramas |
 |---|---|---|---|---|---|---|
-| 2026-12-13 | a964e32 | 289 | 0 | 0 | 100 % (15/15) | 100 % (28/28) |
+| 2026-12-14 | rama `hotfix/casos-mcdc` | 295 | 0 | 0 | 100 % (15/15) | 100 % (28/28) |
 
 ## Casos ejecutados
 
@@ -12,7 +12,7 @@ Unidad probada: `Problema3.recomendarRiego`. La implementación de pruebas corre
 |---|---|
 | Each use | 19 |
 | Pairwise | 247 |
-| Decisiones, MC/DC y valores límite | 22 |
+| Decisiones, MC/DC y valores límite | 28 |
 | Salida por defecto | 1 |
 
 ## Observaciones
