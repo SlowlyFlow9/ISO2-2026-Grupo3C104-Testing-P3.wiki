@@ -14,4 +14,4 @@
 
 - **Diseño de casos (Natalia y Juan), Claude Opus 5.5:** generación de los valores de los casos pairwise.
 - **Proyecto y pruebas JUnit, Claude Code con Claude Sonnet 5.5:** preparar el proyecto y escribir casos de prueba; en la revisión final (14/12), añadir 6 casos MC/DC del diseño que faltaban.
-- **Uso de Adrián y Aitana en las pruebas:** pendiente de indicar.
+- **Pruebas JUnit (Adrián y Aitana), ChatGPT (OpenAI, GPT-6):** ayuda con el código de las pruebas, los comandos de Maven y Git y la comprobación de resultados.
